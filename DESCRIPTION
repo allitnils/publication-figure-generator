@@ -1,0 +1,22 @@
+Package: publicationfigure
+Title: Publication-Quality Figure Generator for SEM and CFA
+Version: 0.1.0
+Authors@R: person("Ivan", "Ocampo", email = "ivan@ivanocampo.com", role = c("aut", "cre"))
+Description: R toolkit for generating journal-submission-ready figures from lavaan SEM
+    and CFA model objects. Includes path diagrams, factor loading plots, and correlation
+    matrices with consistent APA 7-aligned theme.
+License: MIT
+Encoding: UTF-8
+Depends:
+    R (>= 4.3.0)
+Imports:
+    lavaan (>= 0.6),
+    semPlot (>= 1.1),
+    ggplot2 (>= 3.4),
+    ggcorrplot (>= 0.1.4),
+    dplyr (>= 1.1),
+    tidyr (>= 1.3)
+Suggests:
+    patchwork,
+    knitr,
+    rmarkdown
